@@ -58,6 +58,31 @@
     document.querySelectorAll('.reveal').forEach(section => observer.observe(section));
   }
 
+  const deck = document.querySelector('.project-grid');
+  const header = document.querySelector('.site-header');
+
+  function fitProjectStack() {
+    const visible = projects.filter(project => !project.hidden);
+    if (visible.length < 2 || mobile.matches || reduceMotion.matches) {
+      deck.classList.remove('can-stack');
+      return;
+    }
+    const tallest = Math.max(...visible.map(project => project.offsetHeight));
+    visible.forEach((project, index) => {
+      project.style.setProperty('--sheet-offset', index * 6 + 'px');
+    });
+    // A tall card must scroll freely so its last link stays reachable.
+    const needed = header.offsetHeight + tallest + visible.length * 6 + 28;
+    deck.classList.toggle('can-stack', needed <= window.innerHeight);
+  }
+  if ('ResizeObserver' in window) {
+    const observer = new ResizeObserver(fitProjectStack);
+    projects.forEach(project => observer.observe(project));
+  }
+  window.addEventListener('resize', fitProjectStack);
+  reduceMotion.addEventListener('change', fitProjectStack);
+  fitProjectStack();
+
   function filterProjects(filter) {
     const previousPositions = new Map();
     projects.forEach(project => {
@@ -73,11 +98,9 @@
     projects.forEach(project => {
       const show = filter === 'all' || project.dataset.category.split(' ').includes(filter);
       project.hidden = !show;
-      if (show) {
-        count += 1;
-
-      }
+      if (show) count += 1;
     });
+    fitProjectStack();
     if (!reduceMotion.matches) {
       projects.filter(project => !project.hidden).forEach(project => {
         if (!project.animate) return;
@@ -95,9 +118,15 @@
     if (filterStatus) filterStatus.textContent = 'Showing ' + count + ' ' + (count === 1 ? 'project.' : 'projects.');
   }
   filterButtons.forEach(button => button.addEventListener('click', () => filterProjects(button.dataset.filter)));
-  document.querySelectorAll('a[href="#compile"]').forEach(link => link.addEventListener('click', () => {
-    if (document.querySelector('#compile')?.hidden) filterProjects('all');
-  }));
+  function showLinkedProject(hash) {
+    const project = projects.find(item => '#' + item.id === hash);
+    if (!project?.hidden) return;
+    filterProjects('all');
+    return project;
+  }
+  window.addEventListener('hashchange', () => {
+    showLinkedProject(location.hash)?.scrollIntoView();
+  });
 
   const sections = navLinks.map(link => ({ link, target: document.querySelector(link.hash) })).filter(item => item.target);
   let scheduled = false;

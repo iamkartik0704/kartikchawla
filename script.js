@@ -699,12 +699,13 @@ class TerminalResume {
 B.Tech, Chemical Science &amp; Technology — IIT Patna (2025–Present)
 Developer tools, language design, backend systems and infrastructure.
 
-<span style="color: #ffda55;">Currently building</span>
-Compile, an AI-native desktop IDE rewritten in Go + Wails v3.
-93% smaller installer, 50+ installer downloads, and a 1.41s Windows benchmark launch.
+<span style="color: #ffda55;">Selected work</span>
+I wrote ToadCode, a scripting language in TypeScript, and rebuilt Compile’s desktop backend in Go.
+I also led development of Research Vault, a module for IIT Patna’s Academic &amp; Career Council portal.
 
-<span style="color: #ffda55;">Beyond software</span>
-200+ LeetCode problems solved, 1700+ contest rating, state-level chess champion and technical writer.
+<span style="color: #ffda55;">Open source and writing</span>
+I contribute to open source and write about programming on Substack and for NJACK.
+200+ LeetCode problems solved, 1700+ contest rating.
 
 <a href="index.html" style="color:#98fb98">Explore the visual portfolio →</a>`;
     this.printToOutput(outputElement, about);
@@ -908,7 +909,7 @@ ${this.wrapWithColor("╰──────────────────�
       {
         title: "Compile",
         description: "AI-native desktop IDE with multi-LLM support and custom LSP integrations. Rebuilt in Go + Wails v3, reducing installer size by 93%. 50+ downloads.",
-        image: "terminal_images/compile.jpg",
+        image: "terminal_images/compile.jpg?v=2.0.7",
         technologies: ["Go", "Wails v3", "React", "LSP", "Supabase"],
         detail: "index.html#compile",
         demo: "https://compilecode.in/",
