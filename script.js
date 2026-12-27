@@ -597,7 +597,7 @@ class TerminalResume {
     welcome += `<div style="text-align: center; max-width: 100%; width: 100%;">`;
     welcome += `<div style="overflow: hidden; max-width: 100%; white-space: nowrap;">` + this.wrapWithColor(divider, "#555555") + `</div>`;
     welcome += `<div style="white-space: pre-wrap; margin: 5px 0;">` + this.wrapWithColor("Interactive Terminal Resume", "#888888") + `</div>`;
-    welcome += `<div style="white-space: pre-wrap; margin: 5px 0;">` + this.wrapWithColor("Backend Developer • B.Tech Student • Open Source", "#666666") + `</div>`;
+    welcome += `<div style="white-space: pre-wrap; margin: 5px 0;">` + this.wrapWithColor("Developer Tools & Systems • B.Tech Student • Open Source", "#666666") + `</div>`;
     welcome += `<div style="overflow: hidden; max-width: 100%; white-space: nowrap; margin-bottom: 15px;">` + this.wrapWithColor(divider, "#555555") + `</div>`;
     
     welcome += `<div style="white-space: pre-wrap; margin-bottom: 5px;">` + this.wrapWithColor("Type ", "#666666") + this.wrapWithColor("'help'", "#87af87") + this.wrapWithColor(" to see available commands", "#666666") + `</div>`;
@@ -658,7 +658,7 @@ class TerminalResume {
       this.wrapWithColor("Calculate mathematical expressions\n", "#ffffff") +
       this.wrapWithColor("• pdf", "#98fb98") +
       "       " +
-      this.wrapWithColor("Download resume as PDF\n", "#ffffff");
+      this.wrapWithColor("Open latest PDF résumé\n", "#ffffff");
 
 
     const shortcuts =
@@ -694,69 +694,22 @@ class TerminalResume {
   }
 
   showAbout(outputElement = this.output) {
-    const about = `<span style="color: #ff8c00; font-weight: bold;">About Me</span>
+    const about = `<span style="color: #ffda55; font-weight: bold;">About Kartik Chawla</span>
 
-${this.wrapWithColor(
-  "┌─────────────────────────────────────────────────────────┐",
-  "#ff8c00"
-)}
-${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Hi! I'm Kartik Chawla, B.Tech. Student at IIT Patna.",
-      "#ffffff"
-    )}
-${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Passionate about Web Development and Language Design.",
-      "#ffffff"
-    )}
-${this.wrapWithColor(
-  "└─────────────────────────────────────────────────────────┘",
-  "#ff8c00"
-)}
+B.Tech, Chemical Science &amp; Technology — IIT Patna (2025–Present)
+Developer tools, language design, backend systems and infrastructure.
 
-${this.wrapWithColor("Experience", "#ff8c00")}
-${this.wrapWithColor(
-  "   Web Development Sub-Coordinator for major IIT Patna fests",
-  "#ffffff"
-)}
-${this.wrapWithColor("   (Anwesha, TedX, Celesta) & NJACK DevOS club.", "#ff8c00")}
+<span style="color: #ffda55;">Currently building</span>
+Compile, an AI-native desktop IDE rewritten in Go + Wails v3.
+93% smaller installer, 50+ installer downloads, and a 1.41s Windows benchmark launch.
 
-${this.wrapWithColor("Passion", "#ff8c00")}
-${this.wrapWithColor(
-  "   Building dynamically-typed languages like ToadCode and",
-  "#ffffff"
-)}
-${this.wrapWithColor(
-  "   solving complex algorithmic problems (1700+ LeetCode rating).",
-  "#ffffff"
-)}
+<span style="color: #ffda55;">Beyond software</span>
+200+ LeetCode problems solved, 1700+ contest rating, state-level chess champion and technical writer.
 
-${this.wrapWithColor("Strengths", "#ff8c00")}
-${this.wrapWithColor(
-  "   MERN Stack, C/C++, TypeScript, and competitive",
-  "#ffffff"
-)}
-${this.wrapWithColor("   programming. Also a State Level Chess Champion!", "#ffffff")}
-
-${this.wrapWithColor(
-  "╭───────────────────────────────────────────────────────╮",
-  "#ff8c00"
-)}
-${this.wrapWithColor("│", "#ff8c00")} ${this.wrapWithColor(
-      "Ready to bring your innovative ideas to life!",
-      "#ffffff"
-    )} ${this.wrapWithColor("│", "#ff8c00")}
-${this.wrapWithColor(
-  "╰───────────────────────────────────────────────────────╯",
-  "#ff8c00"
-)}`;
-
-    const aboutDiv = document.createElement("div");
-    aboutDiv.innerHTML = about;
-    outputElement.appendChild(aboutDiv);
-    this.scrollToBottom(outputElement.closest(".terminal-content"));
+<a href="index.html" style="color:#98fb98">Explore the visual portfolio →</a>`;
+    this.printToOutput(outputElement, about);
   }
 
-  // Helper method to wrap text with color
   wrapWithColor(text, color) {
     return `<span style="color: ${color}">${text}</span>`;
   }
@@ -828,92 +781,45 @@ ${this.wrapWithColor(
   }
 
   showExperience(outputElement = this.output) {
-    const experience = `<span style="color: #ffff00; font-weight: bold;">Professional Experience</span>
+    const experience = `<span style="color: #ffda55; font-weight: bold;">Leadership &amp; Open Source</span>
 
-<span style="color: #00ffff;">GirlScript Summer Of Code | Contributor</span>
-${this.wrapWithColor(
-  "May 2026 - Present | Remote",
-  "#ffffff"
-)}
-${this.wrapWithColor(
-  "Open Source Contributions",
-  "#98fb98"
-)}
+<span style="color: #98fb98;">NJACK · DevOS Sub-Coordinator | June 2026</span>
+Curated a web development roadmap, building the club website, conducting coding sessions and writing for The Learning Curve.
 
-• ${this.wrapWithColor("Full-Stack Contributor", "#ffa07a")} - ${this.wrapWithColor(
-      "Contributed to multiple projects using modern web technologies.",
-      "#ffffff"
-    )}
+<span style="color: #98fb98;">TEDx &amp; Celesta · Web Dev Sub-Coordinator | April 2026</span>
+Built the TEDx site with ticketing, auth, QR check-in, email alerts and a JS game. Worked on authentication and frontend bugs at Celesta.
 
-<span style="color: #00ffff;">NJACK / Anwesha | Sub-Coordinator / Web Developer</span>
-${this.wrapWithColor(
-  "Apr 2026 - Present | IIT Patna",
-  "#ffffff"
-)}
-${this.wrapWithColor(
-  "Tech & Web Development",
-  "#98fb98"
-)}
+<span style="color: #98fb98;">GirlScript Summer of Code | May 2026</span>
+Contributed secure auth, REST APIs and Zod validation.
 
-• ${this.wrapWithColor("Web Developer", "#ffa07a")} - ${this.wrapWithColor(
-      "Developed web portals and managed tech operations for the college fest.",
-      "#ffffff"
-    )}`;
-
+<span style="color: #98fb98;">Anwesha · IIT Patna</span>
+Worked on FCFS-based accommodation and room allotment.`;
     this.printToOutput(outputElement, experience);
   }
 
   showEducation(outputElement = this.output) {
-    const education = `<span style="color: #ff8c00; font-weight: bold;">Education</span>
+    const education = `<span style="color: #ffda55; font-weight: bold;">Education</span>
 
-${this.wrapWithColor(
-  "┌──────────────────────────────────────────────────┐",
-  "#ff8c00"
-)}
-${this.wrapWithColor("│", "#ff8c00")}${this.wrapWithColor(
-      " B.Tech in Chemical Science and Technology    ",
-      "#ffffff"
-    )}${this.wrapWithColor("│", "#ff8c00")}
-${this.wrapWithColor(
-  "└──────────────────────────────────────────────────┘",
-  "#ff8c00"
-)}
+<span style="color: #98fb98;">Indian Institute of Technology, Patna</span>
+B.Tech — Chemical Science and Technology
+2025–Present · CGPA 8.7
 
-${this.wrapWithColor("Institution:", "#ff8c00")} ${this.wrapWithColor(
-      "Indian Institute of Technology (IIT) Patna",
-      "#ffffff"
-    )}
-${this.wrapWithColor("Duration:", "#ff8c00")}    ${this.wrapWithColor(
-      "2025 - 2029",
-      "#ffffff"
-    )}
-${this.wrapWithColor("Location:", "#ff8c00")}    ${this.wrapWithColor(
-      "Patna, Bihar",
-      "#ffffff"
-    )}`;
-
+CBSE Senior Secondary (2025): 90.0%
+CBSE Secondary (2023): 98.2%`;
     this.printToOutput(outputElement, education);
   }
 
   showSkills(outputElement = this.output) {
-    const skills = `<span style="color: #ffff00; font-weight: bold;">SKILLS</span>
+    const skills = `<span style="color: #ffda55; font-weight: bold;">Technical Skills</span>
 
-• ${this.wrapWithColor("Go (Golang)", "#ffffff")}
-• ${this.wrapWithColor("C/C++", "#ffffff")}
-• ${this.wrapWithColor("Node.js", "#ffffff")}
-• ${this.wrapWithColor("React", "#ffffff")}
-• ${this.wrapWithColor("Express", "#ffffff")}
-• ${this.wrapWithColor("MongoDB / SQL", "#ffffff")}
-• ${this.wrapWithColor("Supabase", "#ffffff")}
-• ${this.wrapWithColor("Docker / GitHub Actions", "#ffffff")}
-• ${this.wrapWithColor("JWT / OAuth", "#ffffff")}
-• ${this.wrapWithColor("Electron / Raylib", "#ffffff")}
+Languages: Go, C/C++, JavaScript, TypeScript
+Frameworks: React, Wails v3, Electron, Raylib, Express, Node.js
+Language design: Lexers, parsers, interpreters, npm, VS Code extensions
+Cloud &amp; Tools: AWS EC2, Git, GitHub Actions, Jenkins, Docker, Postman
+Data: PostgreSQL, MongoDB, Supabase
+Systems: Linux, Windows
 
-Type ${this.wrapWithColor(
-      "skills-visual",
-      "#00e5ff"
-    )} for an interactive skills chart!`;
-
+Type <span style="color:#98fb98">skills-visual</span> to browse my toolkit.`;
     this.printToOutput(outputElement, skills);
   }
 
@@ -1000,61 +906,91 @@ ${this.wrapWithColor("╰──────────────────�
   loadProjects() {
     this.projects = [
       {
-        title: "ToadCode",
-        description: "Dynamically-typed scripting language with hand-written lexer/parser/interpreter. TypeScript.",
-        image: "terminal_images/toadcode.jpg",
-        technologies: ["TypeScript"],
-        demo: "https://marketplace.visualstudio.com/items?itemName=KARTIKCHAWLA.toadcode-pro",
-        repo: "https://github.com/iamkartik0704/customlang"
-      },
-      {
         title: "Compile",
-        description: "AI-native desktop IDE with multi-LLM support and real-time environment compilation. Electron, React.",
+        description: "AI-native desktop IDE with multi-LLM support and custom LSP integrations. Rebuilt in Go + Wails v3, reducing installer size by 93%. 50+ downloads.",
         image: "terminal_images/compile.jpg",
-        technologies: ["Electron", "React", "AI"],
-        demo: "https://www.kartikchawla.in/",
+        technologies: ["Go", "Wails v3", "React", "LSP", "Supabase"],
+        detail: "index.html#compile",
+        demo: "https://compilecode.in/",
+        demoLabel: "Live site",
         repo: "https://github.com/iamkartik0704/compile"
       },
       {
-        title: "RankMatrix",
-        description: "Data-driven MERN application providing predictive college insights for JEE aspirants.",
-        image: "terminal_images/rankmatrix.jpg",
-        technologies: ["MongoDB", "Express", "React", "Node.js"],
-        demo: "https://rankmatrix.onrender.com/",
-        repo: "https://github.com/iamkartik0704/rankmatrix"
+        title: "Compile Web",
+        description: "Containerized client-server IDE, self-hostable with Docker Compose, Nginx and WebSockets.",
+        symbol: "▣",
+        technologies: ["Docker Compose", "Nginx", "Node.js", "WebSockets", "React"],
+        detail: "index.html#compile-web",
+        repo: "https://github.com/iamkartik0704/compile-web/"
       },
       {
-        title: "ZappFoods",
-        description: "Comprehensive backend for a food delivery platform. MERN stack.",
-        image: "terminal_images/zappfood.png",
-        technologies: ["MongoDB", "Express", "React", "Node.js"],
-        demo: "https://zappfood.vercel.app/",
-        repo: "https://github.com/iamkartik0704/Zappfood"
+        title: "Roosters",
+        description: "Zero-cost Cron-as-a-Service on Cloudflare's free tier, with alerts after three consecutive failed pings and no D1 writes on success.",
+        symbol: "↻",
+        technologies: ["Cloudflare Workers", "D1", "Hono", "TypeScript"],
+        detail: "index.html#roosters",
+        demo: "https://roosters-alpha.vercel.app",
+        demoLabel: "Live site",
+        repo: "https://github.com/iamkartik0704/roosters"
+      },
+      {
+        title: "Research Vault",
+        description: "Research ecosystem module for IIT Patna's Academic & Career Council portal; merged into main codebase.",
+        symbol: "▤",
+        technologies: ["React", "Express", "Prisma", "PostgreSQL", "MinIO"],
+        detail: "index.html#research-vault",
+        demo: "https://github.com/PradeepSD476/academic-council-portal/pull/159",
+        demoLabel: "Merged PR"
+      },
+      {
+        title: "ToadCode",
+        description: "Dynamic scripting language with hand-written lexer, parser and tree-walk interpreter, lexical scoping and closures. 37 extension installs.",
+        image: "terminal_images/toadcode.jpg",
+        technologies: ["TypeScript", "npm", "VS Code Extension API"],
+        detail: "index.html#toadcode",
+        demo: "https://marketplace.visualstudio.com/items?itemName=KARTIKCHAWLA.toadcode-pro",
+        demoLabel: "VS Code extension",
+        repo: "https://github.com/iamkartik0704/customlang"
+      },
+      {
+        "title": "RankMatrix",
+        "description": "I built RankMatrix to help JEE aspirants explore their college options using admissions data.",
+        "image": "terminal_images/rankmatrix.jpg",
+        "technologies": [
+          "MongoDB",
+          "Express",
+          "React",
+          "Node.js"
+        ],
+        "detail": "index.html#rankmatrix",
+        "demo": "https://rankmatrix.onrender.com/",
+        "demoLabel": "Live site",
+        "repo": "https://github.com/iamkartik0704/rankmatrix"
+      },
+      {
+        "title": "ZappFoods",
+        "description": "ZappFoods is a backend I built for a food delivery platform using the MERN stack.",
+        "image": "terminal_images/zappfood.png",
+        "technologies": [
+          "MongoDB",
+          "Express",
+          "React",
+          "Node.js"
+        ],
+        "detail": "index.html#zappfoods",
+        "demo": "https://zappfood.vercel.app/",
+        "demoLabel": "Live site",
+        "repo": "https://github.com/iamkartik0704/Zappfood"
       }
     ];
   }
 
   loadSkills() {
     this.skills = {
-      languages: {
-        "Go (Golang)": 90,
-        "C/C++": 85,
-        "JavaScript": 85,
-        "TypeScript": 80
-      },
-      backend: {
-        "Node.js": 85,
-        "Express": 85,
-        "MongoDB": 90,
-        "SQL": 80,
-        "Supabase": 85
-      },
-      tools: {
-        "Docker": 80,
-        "Git/GitHub Actions": 85,
-        "Electron/Raylib": 75,
-        "JWT/OAuth": 80
-      }
+      "Languages": ["Go", "C/C++", "JavaScript", "TypeScript"],
+      "Frameworks": ["React", "Node.js", "Express", "Wails v3", "Electron", "Raylib", "Tailwind CSS"],
+      "Developer tooling": ["LSP", "Lexer / Parser / Interpreter", "npm publishing", "VS Code extensions"],
+      "Data & Infrastructure": ["PostgreSQL", "MongoDB", "Supabase", "Docker", "AWS EC2", "GitHub Actions", "Jenkins", "Linux", "Windows", "Postman", "Git"]
     };
   }
 
@@ -1096,74 +1032,33 @@ ${this.wrapWithColor("╰──────────────────�
   // Projects showcase
   showProjects() {
     const container = this.projectsModal.querySelector(".projects-container");
-    container.innerHTML = this.projects
-      .map(
-        (project) => `
+    container.innerHTML = this.projects.map(project => `
       <div class="project-card">
-        <img src="${project.image}" alt="${
-          project.title
-        }" class="project-image">
+        ${project.image ? `<img src="${project.image}" alt="${project.title}" class="project-image">` : `<div class="project-placeholder" aria-hidden="true">${project.symbol}</div>`}
         <div class="project-details">
           <h3 class="project-title">${project.title}</h3>
           <p class="project-description">${project.description}</p>
-          <div class="project-tech">
-            ${project.technologies
-              .map(
-                (tech) => `
-              <span class="tech-tag">${tech}</span>
-            `
-              )
-              .join("")}
-          </div>
+          <div class="project-tech">${project.technologies.map(tech => `<span class="tech-tag">${tech}</span>`).join("")}</div>
           <div class="project-links">
-            <a href="${project.demo}" class="project-link" target="_blank">
-              <i class="fas fa-external-link-alt"></i> Demo
-            </a>
-            <a href="${project.repo}" class="project-link" target="_blank">
-              <i class="fab fa-github"></i> Repository
-            </a>
+            <a href="${project.detail}" class="project-link">Details ↗</a>
+            ${project.demo ? `<a href="${project.demo}" class="project-link" target="_blank" rel="noopener noreferrer">${project.demoLabel || "Live site"} ↗</a>` : ""}
+            ${project.repo ? `<a href="${project.repo}" class="project-link" target="_blank" rel="noopener noreferrer">Repository ↗</a>` : ""}
           </div>
         </div>
-      </div>
-    `
-      )
-      .join("");
+      </div>`).join("");
     this.showModal(this.projectsModal);
   }
 
-  // Skills visualization
   showSkillsVisualization() {
     const container = this.skillsModal.querySelector(".skills-container");
-    container.innerHTML = Object.entries(this.skills)
-      .map(
-        ([category, skills]) => `
+    container.innerHTML = Object.entries(this.skills).map(([category, skills]) => `
       <div class="skill-category">
         <h3 class="skill-category-title">${category}</h3>
-        <div class="skill-bars">
-          ${Object.entries(skills)
-            .map(
-              ([skill, level]) => `
-            <div class="skill-item">
-              <div class="skill-info">
-                <span class="skill-name">${skill}</span>
-                
-              </div>
-              <div class="skill-progress">
-                <div class="skill-progress-bar" style="width: ${level}%"></div>
-              </div>
-            </div>
-          `
-            )
-            .join("")}
-        </div>
-      </div>
-    `
-      )
-      .join("");
+        <div class="project-tech">${skills.map(skill => `<span class="tech-tag">${skill}</span>`).join("")}</div>
+      </div>`).join("");
     this.showModal(this.skillsModal);
   }
 
-  // File explorer
   navigateFileSystem(path) {
     const parts = path.split("/").filter(Boolean);
     let current = this.fileSystem;
@@ -1179,17 +1074,9 @@ ${this.wrapWithColor("╰──────────────────�
   // PDF Generation
   async generatePDF() {
     const outputElement = this.terminals[this.activeTerminal].input
-      .closest(".terminal-content")
-      .querySelector("[id^='output']");
-    this.printToOutput(outputElement, "Opening resume...", "info");
-    setTimeout(() => {
-      window.open("resume.pdf", "_blank");
-      this.printToOutput(
-        outputElement,
-        "Resume opened in a new tab!",
-        "success"
-      );
-    }, 500);
+      .closest(".terminal-content").querySelector("[id^='output']");
+    window.open("resume.pdf", "_blank", "noopener,noreferrer");
+    this.printToOutput(outputElement, 'Latest résumé: <a href="resume.pdf" style="color:#98fb98">Open PDF</a> · <a href="resume.html" style="color:#98fb98">Web résumé</a>.', "info");
   }
 
   // Mini-game - Snake game with p5.js

@@ -1,19 +1,25 @@
-# Kartik Chawla - Developer Portfolio
+# Kartik Chawla — Developer Portfolio
 
-Welcome to my personal developer portfolio! This site is built with a striking neo-brutalism aesthetic and features an interactive retro terminal.
+My personal portfolio, focused on developer tools, programming languages, and reliable web and cloud applications.
 
-## Features
-- **Neo-Brutalism Design:** Bold colors, sharp contrasting borders, and micro-interactions for a modern, unique feel.
-- **Interactive Terminal:** An integrated, fully-functional web terminal where you can run commands to explore my resume, projects, and skills.
-- **Responsive Layout:** fully optimized for both desktop and mobile viewing.
+## Local preview
 
-## Tech Stack
-- HTML5
-- CSS3 (Custom Neo-Brutalism System)
-- Vanilla JavaScript
+Serve the project root using any static web server, for example:
 
-## Visit
-You can check it out live at [kartikchawla.vercel.app](https://kartikchawla.vercel.app/).
+```sh
+python -m http.server 8000
+```
 
----
+Open http://localhost:8000. No package installation or build step is required.
+
+## Pages
+
+- `index.html`: responsive portfolio with project filters, theme switching, scroll reveals, progress indicator and contact links.
+- `resume.html`: current, print-friendly web résumé, with the original December 2026 PDF available for download.
+- `terminal.html`: interactive terminal, including command history, themes, utilities and games.
+
+The site is deployed at [kartikchawla.in](https://kartikchawla.in/). The project uses static HTML, CSS and JavaScript.
+
+Project claims and metrics reflect the December 2026 résumé. The original updated PDF is stored at `resume.pdf`. Compile's performance results come from Kartik's Windows benchmark.
+
 *Built by Kartik Chawla.*

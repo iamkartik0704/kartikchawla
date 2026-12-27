@@ -1053,3 +1053,27 @@ body {
   font-weight: bold;
   font-family: "Fira Code", monospace;
 }
+
+/* Portfolio refresh: matching warm green/yellow terminal theme and accessible cards. */
+:root {
+  --bg-color:#19251e;
+  --text-color:#f5e8ac;
+  --text-dim:#b8c7bb;
+  --text-bright:#ffda55;
+  --text-highlight:#ffe69b;
+  --border-color:#526456;
+  --terminal-bg:#24342a;
+  --terminal-highlight:#ffffff0a;
+  --input-color:#f8f6e9;
+  --prompt-color:#ffda55;
+  --header-bg:#142019;
+  --success-color:#a4dcb1;
+}
+body{background:#101714}
+.terminal{transform:none;border:1px solid var(--border-color);box-shadow:0 14px 48px #0004}
+.project-placeholder{height:155px;display:grid;place-items:center;background:var(--header-bg);font-size:64px;color:var(--text-bright)}
+.project-links{flex-wrap:wrap}
+.skill-category .project-tech{display:flex;gap:8px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
