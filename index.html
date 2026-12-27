@@ -4,21 +4,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title>Kartik Chawla — Developer tools and software</title>
+  <title>Kartik Chawla | Developer Tools and Software</title>
   <meta name="description" content="Kartik Chawla, B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.">
   <meta name="author" content="Kartik Chawla">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://kartikchawla.in/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kartik Chawla">
+  <meta property="og:locale" content="en_IN">
   <meta property="og:url" content="https://kartikchawla.in/">
-  <meta property="og:title" content="Kartik Chawla — Developer tools and software">
-  <meta property="og:description" content="B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.">
+  <meta property="og:title" content="Kartik Chawla | Developer Tools and Software">
+  <meta property="og:description" content="Kartik Chawla, B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.">
   <meta property="og:image" content="https://kartikchawla.in/image/social-cover.png">
-  <meta property="og:image:alt" content="Kartik Chawla's portfolio">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="3024">
+  <meta property="og:image:height" content="1608">
+  <meta property="og:image:alt" content="Kartik Chawla portfolio social preview">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kartik Chawla — Developer tools and software">
-  <meta name="twitter:description" content="B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.">
+  <meta name="twitter:title" content="Kartik Chawla | Developer Tools and Software">
+  <meta name="twitter:description" content="Kartik Chawla, B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.">
   <meta name="twitter:image" content="https://kartikchawla.in/image/social-cover.png">
+  <meta name="twitter:image:alt" content="Kartik Chawla portfolio social preview">
   <link rel="icon" type="image/png" href="image/kartik-avatar-final.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -31,14 +37,56 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Kartik Chawla",
-    "url": "https://kartikchawla.in/",
-    "image": "https://kartikchawla.in/image/kartik-avatar-final.png",
-    "description": "B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.",
-    "affiliation": {"@type":"CollegeOrUniversity","name":"Indian Institute of Technology Patna"},
-    "knowsAbout": ["Go", "TypeScript", "C++", "Developer Tools", "Language Design", "Cloud Computing", "Backend Development"],
-    "sameAs": ["https://github.com/iamkartik0704","https://www.linkedin.com/in/kartik-chawla-189430203/","https://iamkartik0704.substack.com/"]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kartikchawla.in/#website",
+        "url": "https://kartikchawla.in/",
+        "name": "Kartik Chawla",
+        "publisher": {
+          "@id": "https://kartikchawla.in/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://kartikchawla.in/#profile",
+        "url": "https://kartikchawla.in/",
+        "name": "Kartik Chawla | Developer Tools and Software",
+        "description": "Kartik Chawla, B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.",
+        "isPartOf": {
+          "@id": "https://kartikchawla.in/#website"
+        },
+        "mainEntity": {
+          "@id": "https://kartikchawla.in/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://kartikchawla.in/#person",
+        "name": "Kartik Chawla",
+        "url": "https://kartikchawla.in/",
+        "image": "https://kartikchawla.in/image/kartik-avatar-final.png",
+        "description": "Kartik Chawla, B.Tech student at IIT Patna building developer tools, backend systems, and AI integrations.",
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Indian Institute of Technology Patna"
+        },
+        "knowsAbout": [
+          "Go",
+          "TypeScript",
+          "C++",
+          "Developer Tools",
+          "Language Design",
+          "Cloud Computing",
+          "Backend Development"
+        ],
+        "sameAs": [
+          "https://github.com/iamkartik0704",
+          "https://www.linkedin.com/in/kartik-chawla-189430203/",
+          "https://iamkartik0704.substack.com/"
+        ]
+      }
+    ]
   }
   </script>
   <script src="portfolio.js" defer></script>
